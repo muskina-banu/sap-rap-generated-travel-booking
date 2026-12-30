@@ -60,6 +60,6 @@ The project showcases how RAP can be used to quickly create a complete OData ser
 
 ## 👩‍💻 Author
 
-Anjum Meher
+Muskina Banu
 
 SAP ABAP | ABAP on HANA | ABAP RESTful Application Programming Model
